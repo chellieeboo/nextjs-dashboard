@@ -1,6 +1,6 @@
-@tailwind base;
+@tailwind base; /* reset and default style of HTML */
 @tailwind components;
-@tailwind utilities;
+@tailwind utilities; /* where tailwind class from*/
 
 input[type='number'] {
   -moz-appearance: textfield;
